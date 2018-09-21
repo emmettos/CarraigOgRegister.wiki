@@ -1,3 +1,12 @@
+## SCM Process for Hotfixes
+### Create Hotfix Branch
+1. [GitHub] Create a new branch hotfix-??? from master.
+2. Pull the new hotfix-??? branch from master. `git pull origin hotfix-???; git checkout hotfix-???`
+If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
+
+### Release Hotfix to Production
+
+
 ### SCM Process for Hotfixes
 1. Make sure the master and develop branches are sync'd with origin/master and origin/develop respectively (master and develop should never be ahead of origin/master and origin/develop). `git fetch origin; git branch -vv`
 2. If required sync master with origin/master (this should always result in a fast-forward merge). `git checkout master; git merge origin/master`
