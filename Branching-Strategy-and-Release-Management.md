@@ -5,7 +5,9 @@
 If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
 
 ### Release Hotfix to Production
-
+1. Make sure the latest hotfix-??? commit has been pushed to origin.
+2. [GitHub] Create a Pull Request to merge hotfix-??? to master.
+3. [GitHub] Merge the Pull Request using the Merge Commit option.
 
 ### SCM Process for Hotfixes
 1. Make sure the master and develop branches are sync'd with origin/master and origin/develop respectively (master and develop should never be ahead of origin/master and origin/develop). `git fetch origin; git branch -vv`
