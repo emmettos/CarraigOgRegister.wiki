@@ -1,8 +1,8 @@
 ## SCM and Release Process for Hotfixes
 ### Create Hotfix Branch
 1. [GitHub] Create a new branch hotfix-??? from master.
-2. Fetch the new hotfix-??? branch from master. `git fetch origin hotfix-???; git checkout hotfix-???`
-If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can fetch/pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
+2. Pull the new hotfix-??? branch from master. `git fetch origin hotfix-???; git checkout hotfix-???`
+If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
 
 ### Release Hotfix to Production
 1. Make sure the latest hotfix-??? commit has been pushed to origin.
@@ -10,7 +10,7 @@ If more that one developer is working on the hotfix they can either push and pul
 3. [GitHub] Merge the Pull Request using the Merge Commit option.
 4. [Heroku] Deploy the master branch to Heroku.
 5. Merge the updated origin/master into master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`.
-6. Merge the updated master branch into the develop branch (this should always result in a fast-forward merge). `git checkout develop; git merge master`
+6. Merge the updated master branch into the develop branch ((this merge may result in conflicts that should be resolved on a case by case basis)). `git checkout develop; git merge master`
 7. Push the updated develop branch to origin/develop. `git push origin develop`
 8. Delete the hotfix-??? branch. `git branch hotfix-??? -d`
 9. Merge the updated develop branch into all active feature branches (these merges may result in conflicts that should be resolved on a case by case basis). `git checkout [feature-branch-name]; git merge develop`
