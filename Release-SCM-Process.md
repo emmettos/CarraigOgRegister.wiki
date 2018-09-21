@@ -1,4 +1,4 @@
-# Release SCM Process for Hotfixes
+### Release SCM Process for Hotfixes
 1. Make sure the master and develop branches are sync'd with origin/master and origin/develop respectively (master and develop should never be ahead of origin/master and origin/develop). `git fetch origin; git branch -vv`
 2. If required sync master with origin/master (this should always result in a fast-forward merge). `git checkout master; git merge origin/master`
 3. Ditto for develop with origin/develop.
