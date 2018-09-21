@@ -9,12 +9,11 @@ If more that one developer is working on the hotfix they can either push and pul
 2. [GitHub] Create a Pull Request to merge hotfix-??? to master.
 3. [GitHub] Merge the Pull Request using the Merge Commit option.
 4. [Heroku] Deploy the master branch to Heroku.
-5. Merge the updated origin/master into master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`
-
-11. Merge the updated master branch into the develop branch (this should always result in a fast-forward merge). `git checkout develop; git merge master`
-12. Push the updated develop branch to origin/develop. `git push origin develop`
-13. Delete the hotfix-??? branch. `git branch hotfix-??? -d`
-14. Merge the updated develop branch into all active feature branches (these merges may result in conflicts that should be resolved on a case by case basis). `git checkout [feature-branch-name]; git merge develop`
+5. Merge the updated origin/master into master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`.
+6. Merge the updated master branch into the develop branch (this should always result in a fast-forward merge). `git checkout develop; git merge master`
+7. Push the updated develop branch to origin/develop. `git push origin develop`
+8. Delete the hotfix-??? branch. `git branch hotfix-??? -d`
+9. Merge the updated develop branch into all active feature branches (these merges may result in conflicts that should be resolved on a case by case basis). `git checkout [feature-branch-name]; git merge develop`
 
 
 ## SCM and Release Process for Features
