@@ -37,8 +37,8 @@ When it has been decided that a feature will definitely be released in the next 
 All non-hotfix releases should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that latest develop branch contains the latest code that is ready for production. 
 
 ### Create Release Branch
-1. Make sure the latest commit on the feature branch has been pushed to origin.
-2. [GitHub] Create a new release branch from develop.
+1. Make sure the latest commit on the develop branch has been pushed to origin.
+2. [GitHub] Create a new branch release-vX.X.X from develop.
 
 ### 
 
