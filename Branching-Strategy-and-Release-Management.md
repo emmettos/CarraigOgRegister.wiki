@@ -11,13 +11,13 @@ If more that one developer is working on the hotfix they can either push and pul
 4. [Heroku] Deploy the master branch to Heroku.
 5. [GitHub] Tag a new release from the master branch.
 
-After each deployment origin/master should be merged into origin/develop.
+After each deployment origin/master should be merged into origin/develop without an associated Pull Request.
 
 ### Steps to Merge origin/master into origin/develop
-1. Merge the updated origin/master into local/master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`.
+1. Merge the updated origin/master into local/master. `git fetch origin; git checkout master; git merge origin/master`.
 2. Make sure the latest commit on the develop branch has been pushed to origin.
 3. Make sure the local/develop is sync'd with origin/develop. `git branch -vv`
-4. If required merge origin/develop into local/develop (this should always result in a fast-forward merge). `git checkout develop; git merge origin/develop`
+4. If required merge origin/develop into local/develop. `git checkout develop; git merge origin/develop`
 5. Merge local/master into local/develop (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
 6. Push local/develop to origin/develop. `git push origin develop`
 
