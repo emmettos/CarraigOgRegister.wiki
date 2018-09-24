@@ -34,7 +34,7 @@ When it has been decided that a feature will definitely be released in the next 
 4. [GitHub] Merge the Pull Request using the Merge Commit option.
 
 
-All non-hotfix releases should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that latest develop branch definitely contains the latest code that is ready for production. 
+All non-hotfix releases should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that latest develop branch contains the latest code that is ready for production. 
 
 ### Create Release Branch
 1. Make sure the latest commit on the feature branch has been pushed to origin.
