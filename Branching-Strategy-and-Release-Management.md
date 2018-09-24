@@ -1,10 +1,10 @@
 ## SCM and Release Process for Hotfixes
-### Create Hotfix Branch
+### Steps to Create a Hotfix Branch
 1. [GitHub] Create a new branch hotfix-??? from master.
 2. Pull the new hotfix-??? branch from origin. `git fetch origin hotfix-???; git checkout hotfix-???`
 If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
 
-### Release Hotfix to Production
+### Steps to Release a Hotfix to Production
 1. Make sure the latest commit on the hotfix-??? branch has been pushed to origin.
 2. [GitHub] Create a Pull Request to merge hotfix-??? to master.
 3. [GitHub] Merge the Pull Request using the Merge Commit option.
@@ -20,7 +20,7 @@ If more that one developer is working on the hotfix they can either push and pul
 ## SCM and Release Process for Ongoing Development
 Any changes that will be definitely included in the next release can be made directly on the develop branch. Changes where the release date is unknown or it is unsure whether they will ever even make it to production should be made on a feature branch.
  
-### Create Feature Branch
+### Steps to Create a Feature Branch
 1. Make sure the latest commit on the develop branch has been pushed to origin.
 2. [GitHub] Create a new feature branch from develop.
 3. Pull the new feature branch from origin. `git fetch origin [feature-branch-name]; git checkout [feature-branch-name]`
