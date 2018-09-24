@@ -27,6 +27,10 @@ Any changes that will be definitely included in the next release can be made dir
 If more that one developer is working on the the feature they can either push and pull the latest feature commits to/from origin/[feature-branch-name] or they can pull latest commits from each other. Either way the latest feature commits should be pushed to origin/[feature-branch-name] regularly.
 
 ### Merge Feature Branch into Develop Branch
+1. Make sure the latest commit on the feature branch has been pushed to origin.
+2. Make sure the latest commit on the develop branch has been pushed to origin.
+3. [GitHub] Create a Pull Request to merge the feature branch to develop.
+4. [GitHub] Merge the Pull Request using the Merge Commit option.
 
 
 All non-hotfix releases should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that latest develop branch definitely contains the latest code that is ready for production. 
