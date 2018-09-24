@@ -1,10 +1,10 @@
-## SCM and Release Process for Hotfixes
+## SCM and Deployment Process for Hotfixes
 ### Steps to Create a Hotfix Branch
 1. [GitHub] Create a new branch hotfix-??? from master.
 2. Pull the new hotfix-??? branch from origin. `git fetch origin hotfix-???; git checkout hotfix-???`
 If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
 
-### Steps to Release a Hotfix to Production
+### Steps to Deploy a Hotfix to Production
 1. Make sure the latest commit on the hotfix-??? branch has been pushed to origin.
 2. [GitHub] Create a Pull Request to merge hotfix-??? to master.
 3. [GitHub] Merge the Pull Request using the Merge Commit option.
@@ -17,7 +17,7 @@ If more that one developer is working on the hotfix they can either push and pul
 10. Merge the local/master branch into the local/develop branch (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
 11. Push the local/develop branch to origin/develop. `git push origin develop`
 
-## SCM and Release Process for Ongoing Development
+## SCM and Deployment Process for Ongoing Development
 Any changes that will be definitely included in the next release can be made directly on the develop branch. Changes where the release date is unknown or it is unsure whether they will ever even make it to production should be made on a feature branch.
  
 ### Steps to Create a Feature Branch
@@ -27,20 +27,31 @@ Any changes that will be definitely included in the next release can be made dir
 If more that one developer is working on the the feature they can either push and pull the latest feature commits to/from origin/[feature-branch-name] or they can pull latest commits from each other. Either way the latest feature commits should be pushed to origin/[feature-branch-name] regularly.
 
 When it has been decided that a feature will definitely be released in the next production release it should be merged into the develop branch.
+
 ### Steps to Merge a Feature Branch into the Develop Branch
 1. Make sure the latest commit on the feature branch has been pushed to origin.
 2. Make sure the latest commit on the develop branch has been pushed to origin.
 3. [GitHub] Create a Pull Request to merge the feature branch to develop.
 4. [GitHub] Merge the Pull Request using the Merge Commit option.
 
-
 All non-hotfix releases should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that latest develop branch contains the latest code that is ready for production. 
 
-### Create Release Branch
+### Steps to Create a Release Branch
 1. Make sure the latest commit on the develop branch has been pushed to origin.
 2. [GitHub] Create a new branch release-vX.X.X from develop.
 
-### 
+### Steps to Deploy a Release to Production
+1. Make sure the latest commit on the release-vX.X.X branch has been pushed to origin.
+2. [GitHub] Create a Pull Request to merge release-vX.X.X to master.
+3. [GitHub] Merge the Pull Request using the Merge Commit option.
+4. [Heroku] Deploy the master branch to Heroku.
+5. [GitHub] Tag a new release from the master branch.
+6. Merge the updated origin/master into local/master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`.
+7. Make sure the latest commit on the develop branch has been pushed to origin.
+8. Make sure the local/develop branch is sync'd with origin/develop. `git branch -vv`
+9. If required merge origin/develop into local/develop (this should always result in a fast-forward merge). `git checkout develop; git merge origin/develop`
+10. Merge the local/master branch into the local/develop branch (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
+11. Push the local/develop branch to origin/develop. `git push origin develop`
 
 ### XXXXXXXX
 1. Make sure the master and develop branches are sync'd with origin/master and origin/develop respectively (master and develop should never be ahead of origin/master and origin/develop). `git fetch origin; git branch -vv`
