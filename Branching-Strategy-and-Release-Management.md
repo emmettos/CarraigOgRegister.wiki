@@ -11,9 +11,10 @@ If more that one developer is working on the hotfix they can either push and pul
 4. [Heroku] Deploy the master branch to Heroku.
 5. Merge the updated origin/master into local/master (this should always result in a fast-forward merge). `git fetch origin; git checkout master; git merge origin/master`.
 6. Make sure the latest commit on the develop branch has been pushed to origin.
-7. If required sync local/develop with origin/develop. `git checkout master; git merge origin/master`
-8. Merge the local/master branch into the local/develop branch (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
-9. Push the local/develop branch to origin/develop. `git push origin develop`
+7. Make sure the local/develop branch is sync'd with origin/develop. `git branch -vv`
+8. If required merge origin/develop into local/develop (this should always result in a fast-forward merge). `git checkout develop; git merge origin/develop`
+9. Merge the local/master branch into the local/develop branch (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
+10. Push the local/develop branch to origin/develop. `git push origin develop`
 
 ## SCM and Release Process for Features
 ### Create Feature Branch
