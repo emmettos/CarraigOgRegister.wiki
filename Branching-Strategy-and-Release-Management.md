@@ -45,8 +45,11 @@ When it has been decided that a feature will definitely be released in the next 
 ### Steps to Merge a Feature Branch into the Develop Branch
 1. Make sure the latest commit on the feature branch has been pushed to origin.
 2. Make sure the latest commit on the develop branch has been pushed to origin.
-3. [GitHub] Create a Pull Request to merge the feature branch to develop.
+3. [GitHub] Create a Pull Request to merge the feature branch to develop. NOTE: If GitHub will not create a Pull Request (because of certain merge conflicts) the feature branch should be merged into develop locally and then pushed to origin.
 4. [GitHub] Merge the Pull Request using the Merge Commit option.
+
+### Steps to Locally Merge a Feature Branch into the Develop Branch
+
 
 All ongoing development should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that develop branch contains the code that is ready for production. 
 
