@@ -38,7 +38,7 @@ Any changes that will be definitely included in the next release can be made dir
 1. Make sure the latest commit on the develop branch has been pushed to origin.
 2. [GitHub] Create a new feature branch from develop.
 3. Pull the new feature branch from origin. `git fetch origin [feature-branch-name]; git checkout [feature-branch-name]`
-If more that one developer is working on the the feature they can either push and pull the latest feature commits to/from origin/[feature-branch-name] or they can pull latest commits from each other. Either way the latest feature commits should be pushed to origin/[feature-branch-name] regularly.
+If more that one developer is working on the the feature they can either push and pull the latest feature commits to/from origin/[feature-branch-name] or they can pull latest commits from each other.
 
 When it has been decided that a feature will definitely be released in the next production release it should be merged into the develop branch.
 
