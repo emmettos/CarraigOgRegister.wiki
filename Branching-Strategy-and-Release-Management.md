@@ -12,7 +12,7 @@ A couple of deviations that we make are the following.
 ### Steps to Create a Hotfix Branch
 1. [GitHub] Create a new branch hotfix-??? from master.
 2. Pull the new hotfix-??? branch from origin. `git fetch origin hotfix-???; git checkout hotfix-???`
-If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other. Either way the latest hotfix-??? commits should be pushed to origin/hotfix-??? regularly.
+If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other.
 
 ### Steps to Deploy a Hotfix to Production
 1. Make sure the latest commit on the hotfix-??? branch has been pushed to origin.
