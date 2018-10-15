@@ -4,9 +4,10 @@ This project follows the branching model outlined in the following post.
 
 GitHub is considered the "truth" repository (origin) for this project and all local repositories should be cloned from GitHub. 
 
-A couple of deviations that we make are the following.
+A few deviations that we make are the following.
 1. Hotfix and release branch changes are never directly merged back into the develop branch. Instead, after each deployment the latest master is merged into the develop branch.
-2. All branches are created on origin and local commits, on these branches, should be pushed to origin regularly (at least daily). 
+2. All branches are created on origin and local commits, on these branches, should be pushed to origin regularly (at least daily).
+3. All merges to master (from hotfix or release branches) and to develop (from feature branches) are done on GitHub using Pull Requests.
 
 ## SCM and Deployment Process for Hotfixes
 ### Steps to Create a Hotfix Branch
