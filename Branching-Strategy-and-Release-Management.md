@@ -11,13 +11,13 @@ A few deviations that we make are the following.
 
 ## SCM and Deployment Process for Hotfixes
 ### Steps to Create a Hotfix Branch
-1. [GitHub] Create a new branch hotfix-??? from master.
-2. Pull the new hotfix-??? branch from origin. `git fetch origin hotfix-???; git checkout hotfix-???`
-If more that one developer is working on the hotfix they can either push and pull the latest hotfix-??? commits to/from origin/hotfix-??? or they can pull latest commits from each other.
+1. [GitHub] Create a new branch hotfix-issue-??? from master.
+2. Pull the new hotfix-issue-??? branch from origin. `git fetch origin hotfix-issue-???; git checkout hotfix-issue-???`
+If more that one developer is working on the hotfix they can either push and pull the latest hotfix-issue-??? commits to/from origin/hotfix-issue-??? or they can pull latest commits from each other.
 
 ### Steps to Deploy a Hotfix to Production
-1. Make sure the latest commit on the hotfix-??? branch has been pushed to origin.
-2. [GitHub] Create a Pull Request to merge hotfix-??? to master.
+1. Make sure the latest commit on the hotfix-issue-??? branch has been pushed to origin.
+2. [GitHub] Create a Pull Request to merge hotfix-issue-??? to master.
 3. [GitHub] Merge the Pull Request using the Merge Commit option.
 4. [Heroku] Deploy the master branch to Heroku.
 5. [GitHub] Tag a new release from the master branch.
