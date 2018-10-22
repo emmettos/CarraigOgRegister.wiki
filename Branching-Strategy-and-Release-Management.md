@@ -31,6 +31,7 @@ After each deployment origin/master should be merged into origin/develop without
 4. If required fast forward local/develop to origin/develop. `git fetch origin; git checkout develop; git merge origin/develop`
 5. Merge local/master into local/develop (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge master`
 6. Push local/develop to origin/develop. `git push origin develop`
+7. [Optional] Merge local/develop into any active feature branches.
 
 ## SCM and Deployment Process for Ongoing Development
 Any changes that will be definitely included in the next release can be made directly on the develop branch. Changes where the release date is unknown or it is unsure whether they will ever even make it to production should be made on a feature branch.
@@ -48,12 +49,6 @@ When it has been decided that a feature will definitely be released in the next 
 2. Make sure the latest commit on the develop branch has been pushed to origin.
 3. [GitHub] Create a Pull Request to merge the feature branch to develop. NOTE: If GitHub will not create a Pull Request (because of certain merge conflicts) the feature branch should be merged into develop locally and then pushed to origin.
 4. [GitHub] Merge the Pull Request using the Merge Commit option.
-
-### Steps to Locally Merge a Feature Branch into the Develop Branch
-1. Pull the feature branch from origin. `git fetch origin [feature-branch-name]`
-2. Pull the develop branch from origin. `git fetch origin develop`
-3. Merge local/[feature-branch-name] into local/develop (this merge may result in conflicts that should be resolved on a case by case basis). `git checkout develop; git merge [feature-branch-name]`
-4. Push local/develop to origin/develop. `git push origin develop`.
 
 All ongoing development should be released to production from a release branch. The purpose of the release branch is to prevent the blocking of commits to the develop branch whilst a release is pending. A release branch should be created when it is known that develop branch contains the code that is ready for production. 
 
