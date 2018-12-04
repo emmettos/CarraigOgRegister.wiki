@@ -55,7 +55,7 @@ All ongoing development should be released to production from a release branch. 
 ### Steps to Create a Release Branch
 1. Make sure the latest commit on the develop branch has been pushed to origin.
 2. [GitHub] Create a new branch release-vX.X.X from develop.
-3. Pull the new release-vX.X.X branch from origin. `git fetch origin release-vX.X.X; git checkout hotfix-???`
+3. Pull the new release-vX.X.X branch from origin. `git fetch origin release-vX.X.X; git checkout release-vX.X.X`
 
 ### Steps to Deploy a Release to Production
 1. Make sure the latest commit on the release-vX.X.X branch has been pushed to origin.
